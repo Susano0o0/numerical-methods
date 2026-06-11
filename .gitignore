@@ -1,0 +1,11 @@
+# Notebook checkpoints and caches
+.ipynb_checkpoints/
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
